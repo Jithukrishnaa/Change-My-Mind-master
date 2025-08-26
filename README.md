@@ -1,8 +1,8 @@
-<!-- Template by https://github.com/othneildrew/Best-README-Template -->
+<!-- Template by https://github.com/Jithukrishnaa/Best-README-Template -->
 
 <br />
 <p align="center">
-  <a href="https://github.com/anilsenay/change-my-mind">
+  <a href="https://github.com/Jithukrishnaa/change-my-mind">
     <img src="https://i.ibb.co/7Yhn3wB/change-my-mind-min.png" alt="Header photo" >
   </a>
 
@@ -12,11 +12,11 @@
     A debate app built with React Native / Expo. Using Firebase as backend.
     <br />
     <br />
-    <a href="https://twitter.com/anilsenay">Contact me</a>
+    <a href="https://twitter.com/Jithukrishnaa">Contact me</a>
     ·
-    <a href="https://github.com/anilsenay/change-my-mind/issues">Report Bug</a>
+    <a href="https://github.com/Jithukrishnaa/change-my-mind/issues">Report Bug</a>
     ·
-    <a href="https://github.com/anilsenay/change-my-mind/issues">Request Feature</a>
+    <a href="https://github.com/Jithukrishnaa/change-my-mind/issues">Request Feature</a>
   </p>
 </p>
 
@@ -58,9 +58,9 @@ This is a debate app basically. You can create a debate on any topic to challeng
 * [React Navigation](https://reactnavigation.org/)
 * [Formik](https://formik.org/docs/overview)
 * [date-fns](date-fns.org/)
-* [react-native-snap-carousel](https://github.com/archriss/react-native-snap-carousel)
-* [react-native-notifier](https://github.com/seniv/react-native-notifier)
-* [react-native-collapsible](https://github.com/oblador/react-native-collapsible)
+* [react-native-snap-carousel](https://github.com/Jithukrishnaa/react-native-snap-carousel)
+* [react-native-notifier](https://github.com/Jithukrishnaa/react-native-notifier)
+* [react-native-collapsible](https://github.com/Jithukrishnaa/react-native-collapsible)
 
 <!-- GETTING STARTED -->
 ## Screens
@@ -167,10 +167,7 @@ Distributed under the GPL License. See `LICENSE` for more information.
 
 
 
-<!-- CONTACT -->
-## Contact
 
-[@anilsenay](https://twitter.com/anilsenay)
 
-Project Link: [https://github.com/anilsenay/change-my-mind](https://github.com/anilsenay/change-my-mind)
+Project Link: [https://github.com/Jithukrishnaa/change-my-mind](https://github.com/Jithukrishnaa/change-my-mind)
 
