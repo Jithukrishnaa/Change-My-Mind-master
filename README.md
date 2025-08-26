@@ -122,7 +122,7 @@ npm install expo-cli --global
 1. You need a firebase configuration file. Contact me to get a test configuration file. Without that config, firebase will not work.
 2. Clone the repo
 ```sh
-git clone https://github.com/anilsenay/Change-My-Mind.git
+git clone https://github.com/Jithukrishnaa/Change-My-Mind.git
 ```
 3. Install NPM packages
 ```sh
